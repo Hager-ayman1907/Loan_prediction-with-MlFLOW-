@@ -1,0 +1,30 @@
+scikit-learn
+sklearn-features
+imblearn
+pandas
+matplotlib
+seaborn
+mlflow == 2.22.0
+xgboost
+dagshub
+
+# conda create -n env_mlflow
+# conda activate env_mlflow
+
+# pip install -r requirements.txt
+# pip install ipykernel
+# python -m ipykernel install --user --name=env_mlflow
+# conda install pytorch torchvision torchaudio pytorch-cuda=12.4 -c pytorch -c nvidia
+# mlflow ui
+
+######### upload Github ###########
+# git clone https:code
+# git init
+# git add .
+# git commit -m "Initial commit"
+# git push -u origin main   ممكن يظهر ايرور عشان التزامن ف حلها ؟؟   >>  git pull origin main --rebase 
+# git push -u origin main
+
+# git pull origin main --allow-unrelated-histories
+
+
